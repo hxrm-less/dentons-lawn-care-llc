@@ -1,0 +1,65 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/1.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Front of a white house with a gray block retaining wall, planting bed and steps beside a lawn",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/3.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Gray paver patio behind a house with gray siding, with a chair, covered grill and fire bowl",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/4.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Dark mulch beds with curved edging in front of a house with a white-railed porch",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Curved stone block retaining wall holding a mulched planting bed under a wooden deck",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/7.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Paver walkway beside a gray block-edged mulch bed with potted flowers along a gray building",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-5.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/5.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Paver path and river rock beside a block-edged bed, with flowers in galvanized tubs",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-6.webp",
+    "source_file": "b2/imgs/dentons-lawn-care-llc/0.jpg",
+    "width": 851,
+    "quality": 72,
+    "alt": "Mulched bed with a young evergreen and small plants, edged in gray block along a house",
+    "by_owner": null,
+    "author": ""
+  }
+]
